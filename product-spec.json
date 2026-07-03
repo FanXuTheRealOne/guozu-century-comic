@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "name": "国足百年计划",
+  "slug": "guozu-century-comic",
+  "app_kind": "experiential",
+  "summary": "A bilingual satirical mobile strategy vignette where the user plays a fictional football chairperson, spends absurd budgets, faces comic scandals, and races toward a World Cup miracle through fast local simulation with optional AI-flavored story copy.",
+  "target_user": "Mobile users who enjoy darkly funny football memes, quick roguelike choices, and polished comic scenes.",
+  "core_problem": "The original AI-heavy game waits too long between choices; users need the same satire and stakes with faster turns, stronger visual payoff, and reliable play even when AI is slow.",
+  "primary_loop": [
+    "Review the current four-year cycle and pressure meters",
+    "Choose one spending strategy",
+    "Reveal a satirical comic event with immediate deterministic effects",
+    "Simulate the decisive match quickly",
+    "Read the cycle summary and continue or restart"
+  ],
+  "features": [
+    {
+      "id": "fast-cycle-play",
+      "name": "Fast four-year cycle",
+      "acceptance": [
+        "A user can start a new run and reach the first strategic choice without waiting for an AI response",
+        "Cycle outcomes are produced locally first, with AI copy treated as an optional enhancement instead of a blocking dependency"
+      ]
+    },
+    {
+      "id": "satirical-comic-events",
+      "name": "Satirical comic event deck",
+      "acceptance": [
+        "Each round displays one illustrated comic event such as sponsor pressure, a leader's son being forced into the squad, sea-cucumber training, or a superstar transfer collapse",
+        "Every event has visible stat changes and a short humorous consequence",
+        "A user can type their own football policy and the app converts it into a matching event, risk profile, media reaction, and match consequences"
+      ]
+    },
+    {
+      "id": "quick-match-simulation",
+      "name": "Quick match simulation",
+      "acceptance": [
+        "After resolving the event, a single tap produces a readable match result, key incident, fan reaction, and updated meters",
+        "The match result reflects team strength, debt, public opinion, and absurdity without requiring a remote AI call"
+      ]
+    },
+    {
+      "id": "language-switching",
+      "name": "English / Chinese switch",
+      "acceptance": [
+        "A user can switch all product copy between English and Chinese without leaving the app"
+      ]
+    },
+    {
+      "id": "ambient-bgm",
+      "name": "Stadium satire BGM",
+      "acceptance": [
+        "A user can turn on or mute a light stadium-drama background loop after a tap",
+        "The app remains silent until the mapped BGM control is used"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "home",
+      "purpose": "Start or restart the satirical run",
+      "states": ["idle"]
+    },
+    {
+      "id": "cycle",
+      "purpose": "Show current year, pressure meters, strategy choices, and the current comic event",
+      "states": ["briefing", "event", "resolved"]
+    },
+    {
+      "id": "match",
+      "purpose": "Show fast decisive match simulation and immediate fan reaction",
+      "states": ["ready", "result"]
+    },
+    {
+      "id": "summary",
+      "purpose": "Show cycle summary, progress toward the World Cup, and continue/restart choices",
+      "states": ["complete"]
+    }
+  ],
+  "capabilities": {
+    "auth": false,
+    "database": false,
+    "ai": true,
+    "memory": false,
+    "notifications": false,
+    "mcp": false
+  },
+  "locales": ["en-US", "zh-CN"],
+  "copy_direction": {
+    "en-US": "Sharp, compact football satire with clear game-state labels",
+    "zh-CN": "黑色幽默、足球梗密集、短句推进、按钮文案直接"
+  },
+  "audio": {
+    "bgm_required": true,
+    "mood": "Muted stadium drums, distant crowd swell, comic whistle accents, no vocals",
+    "user_control": "BGM starts muted/off and can be toggled by the user"
+  },
+  "exclusions": [
+    "Full football manager simulation",
+    "Accounts or persistent cloud saves",
+    "Feeds, comments, multiplayer, or social sharing",
+    "AI calls that block the main game loop",
+    "Controls outside the interaction map"
+  ]
+}

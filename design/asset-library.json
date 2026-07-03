@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "style_lock": "Dark satirical football comic UI: black stadium grain, oxblood red drama panels, worn gold stat accents, compact mobile strategy controls, halftone editorial illustrations, no real logos or real-person likenesses.",
+  "assets": [
+    {
+      "id": "primary-red-button",
+      "type": "component",
+      "name": "Primary event resolution button",
+      "mapped_control_id": "cycle-resolve-event",
+      "implementation_hint": "Oxblood red rectangle, 8px radius, worn gold border, whistle icon, press scale 0.98"
+    },
+    {
+      "id": "secondary-gold-button",
+      "type": "component",
+      "name": "Forward match button",
+      "mapped_control_id": "cycle-go-match",
+      "implementation_hint": "Worn gold button with black text and football arrow icon"
+    },
+    {
+      "id": "strategy-option-naturalize",
+      "type": "component",
+      "name": "Naturalize strategy card",
+      "mapped_control_id": "cycle-pick-naturalize",
+      "implementation_hint": "Compact strategy tile with globe/plane symbol and selected border state"
+    },
+    {
+      "id": "strategy-option-youth",
+      "type": "component",
+      "name": "Youth development strategy card",
+      "mapped_control_id": "cycle-pick-youth",
+      "implementation_hint": "Compact strategy tile with youth silhouette symbol and selected border state"
+    },
+    {
+      "id": "strategy-option-local-money",
+      "type": "component",
+      "name": "Local investment strategy card",
+      "mapped_control_id": "cycle-pick-local-money",
+      "implementation_hint": "Compact strategy tile with stadium/region symbol and selected check mark"
+    },
+    {
+      "id": "home-reset-button",
+      "type": "component",
+      "name": "Home restart button",
+      "mapped_control_id": "cycle-home-restart",
+      "implementation_hint": "Small square dark button with house icon; resets to home"
+    },
+    {
+      "id": "language-toggle",
+      "type": "component",
+      "name": "Language toggle",
+      "mapped_control_id": "global-language-toggle",
+      "implementation_hint": "Small segmented CN/EN toggle with cobalt active segment"
+    },
+    {
+      "id": "bgm-toggle",
+      "type": "component",
+      "name": "BGM toggle",
+      "mapped_control_id": "global-bgm-toggle",
+      "implementation_hint": "Small outlined speaker toggle; starts procedural loop only after tap"
+    },
+    {
+      "id": "stat-delta-chip",
+      "type": "state",
+      "name": "Stat delta chip",
+      "mapped_control_id": null,
+      "implementation_hint": "Non-interactive value badge; red for losses, cobalt/gold for absurd gains"
+    },
+    {
+      "id": "match-score-badge",
+      "type": "state",
+      "name": "Match score badge",
+      "mapped_control_id": null,
+      "implementation_hint": "Non-interactive score panel with stamped result and compact shots/on-target line"
+    },
+    {
+      "id": "comic-nepotism-son",
+      "type": "illustration",
+      "name": "Leader's son lineup comic",
+      "mapped_control_id": null,
+      "implementation_hint": "Use /comics/nepotism-son.png for local-investment sponsor-pressure events"
+    },
+    {
+      "id": "comic-sea-cucumber-training",
+      "type": "illustration",
+      "name": "Sea-cucumber fitness comic",
+      "mapped_control_id": null,
+      "implementation_hint": "Use /comics/sea-cucumber-training.png for nutrition/absurd training events"
+    },
+    {
+      "id": "comic-superstar-no-cross",
+      "type": "illustration",
+      "name": "Superstar waits for cross comic",
+      "mapped_control_id": null,
+      "implementation_hint": "Use /comics/superstar-no-cross.png for naturalization events"
+    },
+    {
+      "id": "comic-own-goal-curse",
+      "type": "illustration",
+      "name": "Own-goal curse comic",
+      "mapped_control_id": null,
+      "implementation_hint": "Use /comics/own-goal-curse.png for match disaster results"
+    },
+    {
+      "id": "comic-youth-photo-base",
+      "type": "illustration",
+      "name": "Youth academy photo-op comic",
+      "mapped_control_id": null,
+      "implementation_hint": "Use /comics/youth-photo-base.png for youth-development events"
+    },
+    {
+      "id": "dark-stadium-grain",
+      "type": "background",
+      "name": "Dark stadium grain",
+      "mapped_control_id": null,
+      "implementation_hint": "Layered radial stadium lights plus subtle halftone/noise overlay"
+    },
+    {
+      "id": "comic-card-flip",
+      "type": "motion",
+      "name": "Comic card flip",
+      "mapped_control_id": null,
+      "implementation_hint": "Event card enters with 220ms rotate/translate and respects prefers-reduced-motion"
+    },
+    {
+      "id": "score-stamp-slam",
+      "type": "motion",
+      "name": "Score stamp slam",
+      "mapped_control_id": null,
+      "implementation_hint": "Match result stamp scales from 1.14 to 1 over 420ms"
+    },
+    {
+      "id": "stadium-satire-bgm",
+      "type": "audio",
+      "name": "Stadium satire BGM mood",
+      "mapped_control_id": "global-bgm-toggle",
+      "implementation_hint": "Procedural Web Audio: low muted drum pulse, crowd-like filtered noise, occasional whistle chirp"
+    }
+  ]
+}

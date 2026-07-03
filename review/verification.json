@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "status": "pass",
+  "source_control_inventory": [
+    {
+      "owner": "eazo_sdk",
+      "id": "error-try-again",
+      "file": "src/components/errors/error-fallback-page.tsx"
+    },
+    {
+      "owner": "eazo_sdk",
+      "id": "error-back-home",
+      "file": "src/components/errors/error-fallback-page.tsx"
+    },
+    {
+      "owner": "eazo_sdk",
+      "id": "not-found-back-home",
+      "file": "src/components/errors/not-found-page.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-home-restart",
+      "file": "src/components/guozu/cycle-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-resolve-event",
+      "file": "src/components/guozu/event-panel.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-go-match",
+      "file": "src/components/guozu/event-panel.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "home-start-run",
+      "file": "src/components/guozu/home-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "match-view-summary",
+      "file": "src/components/guozu/match-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "match-simulate",
+      "file": "src/components/guozu/match-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-pick-naturalize",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-pick-youth",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-pick-local-money",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-pick-rotating-strategy",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-custom-strategy-input",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "cycle-submit-custom-strategy",
+      "file": "src/components/guozu/strategy-grid.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "summary-restart",
+      "file": "src/components/guozu/summary-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "summary-next-cycle",
+      "file": "src/components/guozu/summary-screen.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "global-language-toggle",
+      "file": "src/components/guozu/top-controls.tsx"
+    },
+    {
+      "owner": "product",
+      "id": "global-bgm-toggle",
+      "file": "src/components/guozu/top-controls.tsx"
+    },
+    {
+      "owner": "eazo_sdk",
+      "id": "template-language-select",
+      "file": "src/components/i18n/language-switcher.tsx"
+    }
+  ],
+  "commands": [
+    {
+      "name": "lint",
+      "command": "bun run lint",
+      "exit_code": 0,
+      "log": "review/lint.log"
+    },
+    {
+      "name": "build",
+      "command": "bun run build",
+      "exit_code": 0,
+      "log": "review/build.log"
+    }
+  ],
+  "findings": []
+}

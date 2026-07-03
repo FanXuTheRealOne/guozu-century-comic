@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "plugin_version": "0.1.10",
+  "status": "passed",
+  "stage": "preview",
+  "stage_history": [
+    {
+      "stage": "preflight",
+      "status": "in_progress",
+      "entered_at": "2026-07-02T16:33:01Z"
+    },
+    {
+      "stage": "preflight",
+      "status": "passed",
+      "entered_at": "2026-07-02T16:40:06Z"
+    },
+    {
+      "stage": "design",
+      "status": "passed",
+      "entered_at": "2026-07-02T16:56:14Z"
+    },
+    {
+      "stage": "scaffolded",
+      "status": "in_progress",
+      "entered_at": "2026-07-02T17:04:50Z"
+    },
+    {
+      "stage": "scaffold",
+      "status": "passed",
+      "entered_at": "2026-07-02T17:24:28Z"
+    },
+    {
+      "stage": "build",
+      "status": "passed",
+      "entered_at": "2026-07-02T17:24:43Z"
+    },
+    {
+      "stage": "verify",
+      "status": "passed",
+      "entered_at": "2026-07-02T17:33:09Z"
+    },
+    {
+      "stage": "preview",
+      "status": "passed",
+      "entered_at": "2026-07-02T17:34:49Z"
+    }
+  ],
+  "started_at": "2026-07-02T16:33:01Z",
+  "updated_at": "2026-07-02T17:34:49Z",
+  "starter": {
+    "source": "https://github.com/EazoAI/eazo-creator-nextjs-template.git",
+    "branch": "main",
+    "commit": "0067f106872c7f5372916e4fdbd7455eee006a38"
+  },
+  "artifacts": {},
+  "verification": [],
+  "review_cycles": 0,
+  "preview_url": "http://localhost:3100"
+}

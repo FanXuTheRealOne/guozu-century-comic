@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "art_direction": "bauhaus-playful",
+  "palette": {
+    "canvas": "#08070A",
+    "surface": "#151216",
+    "ink": "#F1E6D2",
+    "accent": "#B91F24",
+    "accent_secondary": "#D9AA45"
+  },
+  "typography": {
+    "display_family": "system-ui condensed fallback",
+    "body_family": "system-ui",
+    "scale": {
+      "display": "34/38",
+      "h1": "26/32",
+      "h2": "19/24",
+      "body": "14/20",
+      "caption": "12/16"
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 14,
+    "lg": 22,
+    "xl": 30
+  },
+  "radii": {
+    "sm": 6,
+    "md": 8,
+    "lg": 8
+  },
+  "shadows": {
+    "soft": "0 16px 36px rgba(0,0,0,0.38)",
+    "focus": "0 0 0 3px rgba(217,170,69,0.32)"
+  },
+  "illustration": {
+    "style": "Satirical editorial football comics with bold ink, halftone print grain, dark stadium lighting, oxblood red and worn gold accents",
+    "density": "Medium-high but readable on mobile",
+    "subjects": [
+      "Fictional sponsor's son forced into the lineup",
+      "Sea-cucumber training program",
+      "Superstar striker waiting for a pass",
+      "Own-goal curse in a decisive match",
+      "Youth academy photo-op satire"
+    ]
+  },
+  "reference_board": {
+    "layout": "One tall 390 x 844 mobile event screen with a compact design specimen grid for controls, decorative materials, motion notes, BGM mood, and state elements",
+    "component_specimens": [
+      "Primary red button",
+      "Secondary gold button",
+      "Language toggle",
+      "BGM toggle",
+      "Stat delta chip",
+      "Event card",
+      "Match score badge"
+    ],
+    "decorative_parts": [
+      "Dark stadium grain",
+      "Halftone comic panel",
+      "Gold foil line",
+      "Red card corner",
+      "Lineup board strip",
+      "Whistle icon",
+      "Crowd-noise bars"
+    ]
+  },
+  "motion": {
+    "pace": "Fast, punchy, and readable",
+    "signature": "Comic event cards flip in, score stamps slam onto the match card, and stat chips tick once when values change",
+    "durations_ms": {
+      "micro": 120,
+      "standard": 220,
+      "emphasis": 420
+    },
+    "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+  },
+  "audio": {
+    "bgm": true,
+    "mood": "Muted stadium drums, distant crowd swell, comic whistle stings, no vocals",
+    "interaction": "Starts only after the mapped BGM control is activated"
+  },
+  "components": {
+    "button": {
+      "shape": "Rectangular stadium-poster button with 8px radius, worn border, and strong red or gold fill",
+      "padding": "12px 14px",
+      "emphasis": "Primary action uses oxblood red, forward action uses worn gold, secondary restart uses dark ghost styling"
+    },
+    "card": {
+      "surface": "Dark poster paper with thin worn-gold border and halftone overlay",
+      "border": "1px solid rgba(217,170,69,0.42)"
+    }
+  }
+}

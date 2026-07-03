@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "controls": [
+    {
+      "id": "home-start-run",
+      "screen": "home",
+      "control_type": "button",
+      "label": {
+        "en-US": "Start the 100-Year Run",
+        "zh-CN": "开始百年计划"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Start a new satirical football run",
+      "destination": "cycle:briefing",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "briefing"
+      },
+      "acceptance": "The user reaches the first cycle briefing and can choose a strategy without waiting for AI"
+    },
+    {
+      "id": "cycle-home-restart",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Home",
+        "zh-CN": "首页"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Leave the current run and return to the home screen",
+      "destination": "home:idle",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "home",
+        "state": "idle"
+      },
+      "acceptance": "The app returns to the home screen and can start a fresh run"
+    },
+    {
+      "id": "cycle-pick-rotating-strategy",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Cycle strategy option",
+        "zh-CN": "周期轮换策略"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Choose one of the varied strategy options offered in the current cycle",
+      "destination": "cycle:event",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "event"
+      },
+      "acceptance": "The selected rotating strategy generates a matching event and stat changes"
+    },
+    {
+      "id": "cycle-custom-strategy-input",
+      "screen": "cycle",
+      "control_type": "input",
+      "label": {
+        "en-US": "Write your own strategy",
+        "zh-CN": "输入你的自定义策略"
+      },
+      "feature_id": "satirical-comic-events",
+      "action": "Capture the user's custom football policy text",
+      "destination": "cycle:briefing",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "briefing"
+      },
+      "acceptance": "The typed strategy is kept in the input until submitted or cleared"
+    },
+    {
+      "id": "cycle-submit-custom-strategy",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Run My Strategy",
+        "zh-CN": "执行我的策略"
+      },
+      "feature_id": "satirical-comic-events",
+      "action": "Generate a matching custom event from the user's strategy text",
+      "destination": "cycle:event",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "event"
+      },
+      "acceptance": "A custom event appears whose title, story, risk, stat changes, and fan reaction reflect the submitted text"
+    },
+    {
+      "id": "cycle-pick-naturalize",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Buy a Superstar",
+        "zh-CN": "砸钱归化巨星"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Choose the superstar spending strategy",
+      "destination": "cycle:event",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "event"
+      },
+      "acceptance": "A superstar comic event appears with immediate stat changes"
+    },
+    {
+      "id": "cycle-pick-youth",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Fund Youth Football",
+        "zh-CN": "十年青训大饼"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Choose the youth-development spending strategy",
+      "destination": "cycle:event",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "event"
+      },
+      "acceptance": "A youth-development comic event appears with immediate stat changes"
+    },
+    {
+      "id": "cycle-pick-local-money",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Take Local Money",
+        "zh-CN": "接受地方赞助"
+      },
+      "feature_id": "satirical-comic-events",
+      "action": "Choose the local-investment strategy",
+      "destination": "cycle:event",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "event"
+      },
+      "acceptance": "A leader's-son or sponsor-pressure comic event appears with immediate stat changes"
+    },
+    {
+      "id": "cycle-resolve-event",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Accept the Consequence",
+        "zh-CN": "接受这个后果"
+      },
+      "feature_id": "satirical-comic-events",
+      "action": "Resolve the visible comic event and apply its effects",
+      "destination": "cycle:resolved",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "resolved"
+      },
+      "acceptance": "The event result text and stat deltas are committed to the current run"
+    },
+    {
+      "id": "cycle-go-match",
+      "screen": "cycle",
+      "control_type": "button",
+      "label": {
+        "en-US": "Play Decisive Match",
+        "zh-CN": "踢关键战"
+      },
+      "feature_id": "quick-match-simulation",
+      "action": "Move from the resolved event to the decisive match",
+      "destination": "match:ready",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "match",
+        "state": "ready"
+      },
+      "acceptance": "The match screen shows the opponent, stakes, and simulate control"
+    },
+    {
+      "id": "match-simulate",
+      "screen": "match",
+      "control_type": "button",
+      "label": {
+        "en-US": "Simulate Now",
+        "zh-CN": "立即模拟"
+      },
+      "feature_id": "quick-match-simulation",
+      "action": "Generate a deterministic quick match result",
+      "destination": "match:result",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "match",
+        "state": "result"
+      },
+      "acceptance": "A score, incident, fan reaction, and stat update appear in under one second"
+    },
+    {
+      "id": "match-view-summary",
+      "screen": "match",
+      "control_type": "button",
+      "label": {
+        "en-US": "View Cycle Summary",
+        "zh-CN": "查看周期总结"
+      },
+      "feature_id": "quick-match-simulation",
+      "action": "Move from match result to cycle summary",
+      "destination": "summary:complete",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "summary",
+        "state": "complete"
+      },
+      "acceptance": "The summary screen shows the year, best result, and updated progress"
+    },
+    {
+      "id": "summary-next-cycle",
+      "screen": "summary",
+      "control_type": "button",
+      "label": {
+        "en-US": "Next Four Years",
+        "zh-CN": "进入下个四年"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Advance the run to the next four-year cycle",
+      "destination": "cycle:briefing",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "cycle",
+        "state": "briefing"
+      },
+      "acceptance": "The year advances by four and a new set of strategy choices appears"
+    },
+    {
+      "id": "summary-restart",
+      "screen": "summary",
+      "control_type": "button",
+      "label": {
+        "en-US": "Restart",
+        "zh-CN": "重新开局"
+      },
+      "feature_id": "fast-cycle-play",
+      "action": "Reset all run state",
+      "destination": "home:idle",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "home",
+        "state": "idle"
+      },
+      "acceptance": "The app returns to the home screen with initial state"
+    },
+    {
+      "id": "global-language-toggle",
+      "screen": "home",
+      "control_type": "toggle",
+      "label": {
+        "en-US": "中文",
+        "zh-CN": "EN"
+      },
+      "feature_id": "language-switching",
+      "action": "Switch all product copy between English and Chinese",
+      "destination": "home:idle",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "home",
+        "state": "idle"
+      },
+      "acceptance": "All product copy switches between English and Chinese without navigation"
+    },
+    {
+      "id": "global-bgm-toggle",
+      "screen": "home",
+      "control_type": "toggle",
+      "label": {
+        "en-US": "BGM",
+        "zh-CN": "配乐"
+      },
+      "feature_id": "ambient-bgm",
+      "action": "Toggle the stadium satire background loop",
+      "destination": "home:idle",
+      "destination_reference": {
+        "type": "product_screen_state",
+        "screen_id": "home",
+        "state": "idle"
+      },
+      "acceptance": "BGM starts only after this mapped control is activated and can be muted again"
+    }
+  ]
+}
